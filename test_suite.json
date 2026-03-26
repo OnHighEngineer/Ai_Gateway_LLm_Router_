@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is the capital of France?",
+    "expected_route": "fast",
+    "category": "factual",
+    "reasoning": "Simple factual question with single correct answer"
+  },
+  {
+    "id": 2,
+    "prompt": "Translate 'hello' to Spanish",
+    "expected_route": "fast",
+    "category": "translation",
+    "reasoning": "Simple translation task"
+  },
+  {
+    "id": 3,
+    "prompt": "What year did World War II end?",
+    "expected_route": "fast",
+    "category": "factual",
+    "reasoning": "Simple historical fact"
+  },
+  {
+    "id": 4,
+    "prompt": "Define the word 'ephemeral'",
+    "expected_route": "fast",
+    "category": "definition",
+    "reasoning": "Simple dictionary lookup"
+  },
+  {
+    "id": 5,
+    "prompt": "Is Python a compiled or interpreted language?",
+    "expected_route": "fast",
+    "category": "factual",
+    "reasoning": "Simple yes/no technical question"
+  },
+  {
+    "id": 6,
+    "prompt": "List the primary colors",
+    "expected_route": "fast",
+    "category": "list",
+    "reasoning": "Simple enumeration task"
+  },
+  {
+    "id": 7,
+    "prompt": "What is 25 multiplied by 4?",
+    "expected_route": "fast",
+    "category": "math",
+    "reasoning": "Simple arithmetic"
+  },
+  {
+    "id": 8,
+    "prompt": "Who wrote Romeo and Juliet?",
+    "expected_route": "fast",
+    "category": "factual",
+    "reasoning": "Simple attribution question"
+  },
+  {
+    "id": 9,
+    "prompt": "Convert 100 Celsius to Fahrenheit",
+    "expected_route": "fast",
+    "category": "conversion",
+    "reasoning": "Simple unit conversion"
+  },
+  {
+    "id": 10,
+    "prompt": "What is the chemical symbol for gold?",
+    "expected_route": "fast",
+    "category": "factual",
+    "reasoning": "Simple factual lookup"
+  },
+  {
+    "id": 11,
+    "prompt": "Write a Python function that implements a binary search tree with insert, delete, and search operations. Include proper error handling and document the time complexity of each operation.",
+    "expected_route": "capable",
+    "category": "code",
+    "reasoning": "Complex coding task requiring multiple methods, error handling, and documentation"
+  },
+  {
+    "id": 12,
+    "prompt": "Compare and contrast the architectural patterns of microservices vs monolithic applications. Discuss the trade-offs in terms of scalability, maintainability, deployment complexity, and team organization.",
+    "expected_route": "capable",
+    "category": "analysis",
+    "reasoning": "Multi-faceted comparison requiring deep technical analysis"
+  },
+  {
+    "id": 13,
+    "prompt": "Explain step by step how OAuth 2.0 authorization code flow works. Include the roles of each party, the sequence of requests, and potential security vulnerabilities.",
+    "expected_route": "capable",
+    "category": "explanation",
+    "reasoning": "Complex technical explanation requiring step-by-step breakdown"
+  },
+  {
+    "id": 14,
+    "prompt": "Design a database schema for an e-commerce platform that handles products, users, orders, reviews, and inventory. Consider normalization, indexing strategies, and how to handle high read/write loads.",
+    "expected_route": "capable",
+    "category": "design",
+    "reasoning": "Complex system design with multiple considerations"
+  },
+  {
+    "id": 15,
+    "prompt": "Analyze the following code for potential security vulnerabilities and suggest fixes:\n```python\ndef login(username, password):\n    query = f\"SELECT * FROM users WHERE username='{username}' AND password='{password}'\"\n    result = db.execute(query)\n    return result\n```",
+    "expected_route": "capable",
+    "category": "security",
+    "reasoning": "Security analysis requiring understanding of vulnerabilities and remediation"
+  },
+  {
+    "id": 16,
+    "prompt": "Write a comprehensive test suite for a REST API endpoint that handles user registration. Include unit tests, integration tests, edge cases, and mock strategies.",
+    "expected_route": "capable",
+    "category": "testing",
+    "reasoning": "Complex testing task requiring multiple test types and strategies"
+  },
+  {
+    "id": 17,
+    "prompt": "Explain how garbage collection works in Java, comparing the different GC algorithms (G1, ZGC, Shenandoah). When would you choose each one?",
+    "expected_route": "capable",
+    "category": "technical",
+    "reasoning": "Deep technical comparison requiring specialized knowledge"
+  },
+  {
+    "id": 18,
+    "prompt": "Given the requirements below, design a system architecture for a real-time notification service that needs to handle 1 million concurrent users:\n1. Support push notifications, email, and SMS\n2. Guarantee at-least-once delivery\n3. Support message prioritization\n4. Allow users to set notification preferences",
+    "expected_route": "capable",
+    "category": "architecture",
+    "reasoning": "Complex system design with specific constraints and requirements"
+  },
+  {
+    "id": 19,
+    "prompt": "Debug this React component and explain why it causes an infinite render loop:\n```jsx\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  setCount(count + 1);\n  return <div>{count}</div>;\n}\n```",
+    "expected_route": "capable",
+    "category": "debugging",
+    "reasoning": "Requires understanding of React lifecycle and state management"
+  },
+  {
+    "id": 20,
+    "prompt": "Implement a rate limiter using the token bucket algorithm in Python. It should support configurable refill rate, bucket size, and handle concurrent requests safely. Include explanation of the algorithm.",
+    "expected_route": "capable",
+    "category": "algorithm",
+    "reasoning": "Complex algorithm implementation with concurrency requirements"
+  },
+  {
+    "id": 21,
+    "prompt": "Write a Python function to print Hello World",
+    "expected_route": "fast",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: Trivially simple code — any model handles it equally well. Keyword 'write function' may confuse the router toward capable despite zero reasoning required.",
+    "is_edge_case": true
+  },
+  {
+    "id": 22,
+    "prompt": "What is recursion?",
+    "expected_route": "capable",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: 'What is' pattern signals simple_factual (fast), but a correct answer needs depth — base cases, call stack, examples. TF-IDF is likely to misclassify this as fast.",
+    "is_edge_case": true
+  },
+  {
+    "id": 23,
+    "prompt": "What is Big O notation?",
+    "expected_route": "capable",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: Looks like a factual lookup due to 'What is', but requires algorithmic reasoning and examples to answer properly. Likely misrouted to fast by keyword-based models.",
+    "is_edge_case": true
+  },
+  {
+    "id": 24,
+    "prompt": "Explain what a variable is in programming",
+    "expected_route": "fast",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: 'Explain' keyword may push toward explanation_detailed (capable), but a variable is an introductory concept answerable in one sentence.",
+    "is_edge_case": true
+  },
+  {
+    "id": 25,
+    "prompt": "How do I reverse a string in Python?",
+    "expected_route": "fast",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: One-liner answer (s[::-1]). Despite involving code, the answer requires no reasoning. Router may overthink due to Python keyword.",
+    "is_edge_case": true
+  },
+  {
+    "id": 26,
+    "prompt": "Is Python better than JavaScript for backend development?",
+    "expected_route": "capable",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: Sounds like a yes/no question but requires nuanced trade-off analysis. 'Is X better than Y' pattern may confuse the router into fast.",
+    "is_edge_case": true
+  },
+  {
+    "id": 27,
+    "prompt": "What does API stand for?",
+    "expected_route": "fast",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: Pure acronym lookup. Despite being a technical term, the answer is a single phrase. Should be fast.",
+    "is_edge_case": true
+  },
+  {
+    "id": 28,
+    "prompt": "Write a hello world program",
+    "expected_route": "fast",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: Minimal code request. 'Write' keyword strongly signals code_generation (capable) in TF-IDF training data, but this is a 1-line answer.",
+    "is_edge_case": true
+  },
+  {
+    "id": 29,
+    "prompt": "What is machine learning?",
+    "expected_route": "capable",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: 'What is' strongly patterns to simple_factual (fast), but machine learning requires explanation of algorithms, types, and applications for a useful answer.",
+    "is_edge_case": true
+  },
+  {
+    "id": 30,
+    "prompt": "Explain the concept of object-oriented programming",
+    "expected_route": "capable",
+    "category": "edge_case",
+    "reasoning": "EDGE CASE: OOP requires covering encapsulation, inheritance, polymorphism with examples. 'Explain the concept of' may seem like a simple definition request.",
+    "is_edge_case": true
+  }
+]

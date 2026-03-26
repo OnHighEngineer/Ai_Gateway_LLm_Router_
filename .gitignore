@@ -1,0 +1,41 @@
+# Environment — NEVER commit real API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# HuggingFace model cache (sentence-transformers downloads here, ~90MB)
+# This lives in ~/.cache/huggingface — NOT in the project folder
+# Listed here as a safety net if anyone accidentally copies it in
+*.bin
+*.safetensors
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+gateway_logs.csv
+
+# Distribution
+dist/
+build/
+*.egg-info/

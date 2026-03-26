@@ -1,0 +1,30 @@
+# AI Gateway Dependencies
+# =======================
+
+# Core Web Framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.6.0
+python-dotenv>=1.0.0
+
+# LLM Integration (unified interface for Groq, Gemini, etc.)
+litellm>=1.28.0
+httpx>=0.26.0
+
+# Routing Model — TF-IDF (primary) + Embedding NN (comparison)
+scikit-learn>=1.4.0
+numpy>=1.26.0
+sentence-transformers>=2.7.0   # for Embedding+NN router (~22MB MiniLM download)
+torch>=2.0.0                   # neural network backend
+
+# Token Counting
+tiktoken>=0.6.0
+
+# Log Viewer Dashboard
+streamlit>=1.31.0
+pandas>=2.0.0
+requests>=2.31.0
+plotly>=5.18.0
+
+# Testing
+pytest>=8.0.0
